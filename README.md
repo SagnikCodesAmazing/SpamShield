@@ -1,15 +1,15 @@
-# SpamShield
+# 🛡️ SpamShield
 
-SpamShield is an AI-powered Android application that detects spam messages and alerts users in real time. The application performs on-device machine learning inference using ONNX Runtime, allowing spam detection to work completely offline without sending user data to external servers.
+AI-powered Android spam detection application built using Kotlin, Jetpack Compose and ONNX Runtime.
 
-## Features
+### Key Features
 
-* Offline spam detection using Machine Learning
-* ONNX Runtime integration for on-device inference
-* Real-time spam alerts and notifications
-* Modern Android UI built with Jetpack Compose
-* Local threat history tracking
-* Privacy-focused design with no cloud dependency
+- Offline spam detection
+- On-device AI inference
+- Real-time threat alerts
+- Modern Material 3 UI
+- Privacy-focused architecture
+- Privacy-focused design with no cloud dependency
 
 ## Tech Stack
 
@@ -42,11 +42,14 @@ SpamShield is an AI-powered Android application that detects spam messages and a
 
 ## Screenshots
 
-### Home Screen
-![Home](ScreenShot/home.png)
+<p align="center">
+  <img src="ScreenShot/home.png" width="250"/>
+  <img src="ScreenShot/history.png" width="250"/>
+</p>
 
-### Threat History
-![History](ScreenShot/history.png)
+<p align="center">
+  <img src="ScreenShot/detection.png" width="250"/>
+</p>
 
 
 ## Future Improvements
