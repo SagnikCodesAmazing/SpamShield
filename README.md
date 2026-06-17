@@ -40,6 +40,14 @@ SpamShield is an AI-powered Android application that detects spam messages and a
 4. The prediction result determines whether the message is likely spam or safe.
 5. Users receive alerts and can review message history inside the app.
 
+## Screenshots
+
+### Home Screen
+![Home](ScreenShot/home.png)
+
+### Threat History
+![History](ScreenShot/history.png)
+
 
 ## Future Improvements
 
