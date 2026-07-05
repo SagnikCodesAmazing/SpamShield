@@ -1,6 +1,8 @@
 # 🛡️ SpamShield
 
-AI-powered Android spam detection application built using Kotlin, Jetpack Compose and ONNX Runtime.
+A privacy-first Android application that detects spam SMS messages in real time using fully offline, on-device machine learning inference.
+
+Built with Kotlin, Jetpack Compose, Material 3, and ONNX Runtime.
 
 ### Key Features
 
@@ -32,13 +34,18 @@ AI-powered Android spam detection application built using Kotlin, Jetpack Compos
 * Git
 * Android Studio
 
-## How It Works
+## 🧠 How SpamShield Works
 
-1. Incoming messages are analyzed by the application.
-2. The text is converted into machine-learning compatible representations.
-3. The ONNX model performs inference directly on the device.
-4. The prediction result determines whether the message is likely spam or safe.
-5. Users receive alerts and can review message history inside the app.
+1. SpamShield monitors incoming SMS messages on the Android device.
+2. The message text is preprocessed and converted into a model-compatible representation.
+3. An optimized ONNX model runs inference directly on the device.
+4. The classification result determines whether the message is suspicious or safe.
+5. Suspicious messages trigger a real-time Android notification.
+6. Detection results are stored locally and displayed in the Threat History dashboard.
+
+### 🔐 Privacy-First Architecture
+
+SpamShield performs inference directly on the user's device. SMS content does not need to be sent to an external prediction server, reducing network dependency and keeping sensitive message data local.
 
 ## Screenshots
 
